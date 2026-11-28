@@ -18,10 +18,22 @@
   ],
   "fullVerificationClaim": false,
   "latestUserTest": {
-    "foundryVersion": "14.370",
-    "reportedOn": "2026-11-13",
+    "foundryVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "reportedOn": "2026-11-28",
     "reportedBy": "Daniel Brune",
     "compatibilityConfirmed": true,
-    "individualStepsReported": false
-  }
+    "individualStepsReported": false,
+    "agentPerformedLiveTest": false
+  },
+  "previousUserTests": [
+    {
+      "foundryVersion": "14.370",
+      "reportedOn": "2026-11-13",
+      "reportedBy": "Daniel Brune",
+      "compatibilityConfirmed": true,
+      "individualStepsReported": false
+    }
+  ]
 }

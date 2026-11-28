@@ -1,6 +1,6 @@
 # Dragon Cards - Card Deck
 
-Version 1.0.5 · Daniel Brune und ChatGPT/Codex (KI-Unterstützung) · Zielplattform: Foundry VTT V14.
+Version 1.0.6 · Daniel Brune und ChatGPT/Codex (KI-Unterstützung) · Zielplattform: Foundry VTT V14.
 
 Eigenständiges, optionales Inhaltsmodul für das Dracima-Drachenkartenset.
 Ein natives Kartenkompendium enthält drei Decks: realistische Fantasy,
@@ -80,13 +80,13 @@ Die API liest ausschließlich Daten. Details: [METADATA.md](docs/METADATA.md).
 
 ## Kompatibilität und Prüfstand
 
-Aktuelles Ziel: Foundry 14.370. Mindestversion: 14, ohne Obergrenze.
+Aktuelles Ziel: Foundry 14.371. Mindestversion: 14, ohne Obergrenze.
 
 
-Im Manifest ist Foundry **14.370** als `compatibility.verified` eingetragen.
+Im Manifest ist Foundry **14.371** als `compatibility.verified` eingetragen.
 Eine maximale Foundry-Version ist nicht festgelegt. Neuere Versionen bleiben
 installierbar; die Verifizierungsangabe wird erst nach einem Praxistest erweitert.
-Grundlage sind Daniel Brunes bestätigte Kompatibilitätstests auf 14.370. Kein eigener Live-Test durch
+Grundlage sind Daniel Brunes bestätigte Kompatibilitätstests auf 14.371. Kein eigener Live-Test durch
 ChatGPT/Codex. Die gesonderte Spielerhand- und Berechtigungsprüfung bleibt offen.
 Referenz der Implementierung: offizielle V14-API, Dokumentationsstand 14.368.
 
@@ -125,3 +125,5 @@ Daniel Brune bestätigt Foundry V14 Build 369: alle drei Decks importiert, jewei
 
 Repository: https://github.com/666Arukard/dragon-cards-card-deck
 
+
+Aktuelle Testumgebung: Foundry 14.371 mit D&D 5e 6.1.2. Daniel Brune bestätigt die Funktion am 28. November 2026. Keine verpflichtende Systemabhängigkeit.
